@@ -1,0 +1,1061 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage{amsmath,amsthm,booktabs,newtxmath}
+\usepackage[no-math]{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{microtype,tikz}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The spectrum of approximation by three-planes in dimension five},pdfauthor={Robin Gounder and Samuel Schmidt},pdfkeywords={Diophantine approximation, intermediate exponents, parametric geometry of numbers, semialgebraic sets, transference}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\widowpenalty=10000 \clubpenalty=10000
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\wh}{\widehat\omega}
+\newcommand{\A}{\mathcal A}
+\newcommand{\C}{\mathcal C}
+\newcommand{\J}{\mathcal J}
+\newcommand{\X}{\mathcal X}
+\newcommand{\id}{\mathrm{id}}
+\title{\vspace{-34pt}The spectrum of approximation by\\three-planes in dimension five\vspace{-5pt}}
+\author{\rule{0pt}{14pt}Robin Gounder\textsuperscript{1}, Samuel Schmidt\textsuperscript{1,2}\\[3pt]
+{\small\textsuperscript{1}Vaionex Corporation}\\[3pt]
+{\small\textsuperscript{2}Cornell University}\\[3pt]
+{\small Correspondence: \href{mailto:robin@vaionex.com}{robin@vaionex.com}}}
+\date{15 December 2026\vspace{-7pt}}
+\begin{document}
+\maketitle
+\begin{abstract}
+\bfseries\boldmath
+We determine the joint spectrum of the uniform and ordinary exponents
+of approximation by rational three-dimensional subspaces of $\R^5$.
+Its lower boundary has nine successive algebraic arcs. A quadratic
+candidate for the boundary is sharp on three separate nondegenerate intervals.
+On each of the two intervening gaps we obtain two different sharp
+obstructions by counting returns between successive motions of
+the smallest coordinate. The spectrum is semialgebraic over $\Q$.
+We give a quantifier-free membership test and rational certificates
+for the finite comparisons and the construction of periods.
+At each of two crossings the adjacent ordinary exponent has exactly
+two possible values. The corresponding periods have two multiplicatively
+independent dilation scales.
+\end{abstract}
+\noindent\textbf{Keywords}\quad Diophantine approximation, intermediate
+exponents, parametric geometry of numbers, semialgebraic sets, successive minima.
+
+\section{The spectrum and a membership test}
+
+For a unit vector $u\in\R^5$ with $\Q$-linearly independent coordinates,
+let $a=\wh_2(u)$ and $b=\omega_2(u)$ be the suprema of the real $w$
+for which a rational three-plane $V=V(X)$ can be found satisfying
+\[
+           H(V)\le X,\qquad H(V)\operatorname{dist}(u,V)\le X^{-w}
+\]
+for each sufficiently large $X$ and for arbitrarily large $X$,
+respectively. Here $H(V)$ is the Euclidean covolume of $V\cap\mathbb Z^5$.
+Write $\mathcal S_{3,5}$ for the set of all pairs $(a,b)$.
+
+Rivard-Cooke and Roy \cite{RCR} disproved the geometric conjecture
+for this spectrum. They determined its unbounded arc and a portion
+of a second arc, asking how far the latter extends and whether the
+spectrum is semialgebraic. These questions are delicate because
+spectra of general linear forms can fail to be semialgebraic
+\cite{Counter}. We answer both for $\mathcal S_{3,5}$.
+Together with the two-plane result \cite{Two} and the endpoint
+cases of \cite{RCR}, this gives semialgebraic descriptions of every
+ordinary and uniform pair of the same index in dimension five. Our argument uses the order
+of the three largest successive minima to count the steps between
+two changes in the first minimum.
+
+For finite $3/2\le a\le b$ put $g=b/a$ and set
+\[
+ G=g^2+\frac g{g+1},\qquad C=1-g+\tfrac32g^2,\qquad
+ A=1+g^2,\qquad \delta=A-a.
+\]
+We use the functions
+\begin{align*}
+ S_1&=\delta\big(a(g^2-1)+2g\big)-g^2,\\
+ L_1&=\left(2g+2-\frac{2a}g\right)
+       \frac{2g/(2-g)-a}{a-1}-\left(2a+1-\frac{2a}g\right).
+\end{align*}
+For the second pair define
+\[
+ X_*=\frac{g}{g-\delta},\quad V_*=gX_*,\quad Z_*=(a-g)X_*,
+ \quad Y_*=(a-1)V_*+1-Z_*,\quad
+ M_*=\frac{agV_*-1-Z_*}{a-1},
+\]
+\[
+ R=\frac{g}{2-g},\qquad d=\frac{2R-a}{a-1},
+ \qquad i=\frac{d+R-a}{a-1}.
+\]
+Then put
+\[
+ S_2=\delta(agM_*-Y_*)-g^2,\qquad
+ L_2=d+i-a-\frac{(a-1)(a-g)}{g^2+g-a}.
+\]
+These expressions are used only on the indicated domains.
+All decimal endpoints in this paper are exact rationals.
+
+\begin{theorem}\label{membership}
+The finite part of $\mathcal S_{3,5}$ consists exactly of the pairs
+$3/2\le a\le b$ satisfying
+\begin{equation}\label{global}
+       a\le A,\qquad a\le \max(G,C)
+\end{equation}
+and the two implications
+\begin{align}
+ 1.63\le g\le1.78,\ a\ge3 &\quad\Longrightarrow\quad
+                 S_1\ge0\ \text{or}\ L_1\ge0,\label{gap1}\\
+ 1.849\le g\le1.878,\ a\ge4.1 &\quad\Longrightarrow\quad
+                 S_2\ge0\ \text{or}\ L_2\ge0.\label{gap2}
+\end{align}
+The remaining pairs are $(a,\infty)$ with $3/2\le a\le\infty$.
+In particular the spectrum is semialgebraic over $\Q$, also in the
+coordinates $1/(1+a),1/(1+b)$.
+\end{theorem}
+
+For fixed $g$ let $H(g)$ be the largest allowed $a$. Write $s_j,l_j$
+for the zeros in $a$ of $S_j,L_j$ on the respective intervals
+$[3,4.3]$ and $[4.1,4.5]$ for $j=1,2$.
+We use the first roots on $[1.618,1.81]$ and the second on $[1.849,1.878]$.
+The six crossing parameters are specified by the table. The other
+two junctions are $\sqrt2$ and $2$.
+\begin{center}
+\begin{tabular}{clcc}
+\toprule
+Parameter & Equality & Lower bound & Upper bound\\
+\midrule
+$\alpha_1$ & $C=s_1$ & 1.63087 & 1.63088\\
+$\beta_1$ & $s_1=l_1$ & 1.74903 & 1.74904\\
+$\gamma_1$ & $l_1=C$ & 1.77849 & 1.77850\\
+$\alpha_2$ & $C=s_2$ & 1.8490578 & 1.8490579\\
+$\beta_2$ & $s_2=l_2$ & 1.8731592 & 1.8731593\\
+$\gamma_2$ & $l_2=C$ & 1.8770116 & 1.8770117\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{corollary}\label{arcs}
+The lower boundary of the finite spectrum is
+$(H(g),gH(g))$ for $1\le g<\infty$.
+In order of increasing $g$, the formulas for $H$ are
+\[
+  G,\quad C,\quad s_1,\quad l_1,\quad C,\quad
+  s_2,\quad l_2,\quad C,\quad A.
+\]
+In particular the maximal interval of equality with $C$ containing
+$[1.798,1.839]$ is $[\gamma_1,\alpha_2]$ in $g$, or
+$[C(\gamma_1),C(\alpha_2)]$ in the uniform exponent.
+\end{corollary}
+
+The boundary function $a\mapsto aH^{-1}(a)$ is continuous. In the
+range $2(1+1/\sqrt3)\le a\le5$ considered in \cite[Section 10]{RCR},
+the maximal intervals of agreement with the quadratic are
+\[
+ [2(1+1/\sqrt3),C(\alpha_1)],\quad
+ [C(\gamma_1),C(\alpha_2)],\quad [C(\gamma_2),5].
+\]
+The third is longest by the rational brackets above. Theorem~\ref{rigidity}
+below shows that the adjacent exponent has no continuous selection
+through either of the two crossings $\beta_j$.
+
+The finite comparisons used below are certified with rational interval
+arithmetic in Section~\ref{computer}. On the two rectangles in
+\eqref{gap1}--\eqref{gap2} ending at $a=4.3,4.5$, respectively, both
+residuals decrease in $a$ and increase in $g$. Their roots exist,
+and $s_j'<C'<l_j'$ wherever these comparisons are needed for the
+crossings. For the first pair below $1.74$ one can instead use
+$L_1(g,s_1)<0$. Together with
+\[
+ C-G=\frac{(g-1)(g^2-2)}{2(g+1)},\qquad A-C=g(2-g)/2,
+\]
+this gives precisely the listed branches and makes $H$ continuous
+and strictly increasing from $3/2$ to infinity. In each rectangle
+$H=\min(C,\max(s_j,l_j))$. The guards and \eqref{global} ensure
+positive denominators, so the implications are polynomial tests
+after clearing denominators.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize]
+\draw[black!60] (0,4.35) node[left] {$0.06$} -- (0,2.55) node[left] {$0$} -- (6,2.55);
+\draw[gray,densely dashed] (4.8026,2.55) -- ++(0,1.8);
+\draw[thick,blue!55!black] plot coordinates {
+(0.0000,2.5500) (0.2401,2.6143) (0.4803,2.6799) (0.7204,2.7468) (0.9605,2.8151) (1.2006,2.8847) (1.4408,2.9557) (1.6809,3.0279) (1.9210,3.1015) (2.1612,3.1765) (2.4013,3.2527) (2.6414,3.3303) (2.8815,3.4092) (3.1217,3.4895) (3.3618,3.5710) (3.6019,3.6539) (3.8421,3.7381) (4.0822,3.8237) (4.3223,3.9105) (4.5624,3.9987) (4.8026,4.0882)};
+\draw[thick,red!55!black] plot coordinates {
+(4.8026,4.0882) (4.8624,4.0191) (4.9223,3.9492) (4.9822,3.8786) (5.0421,3.8071) (5.1019,3.7348) (5.1618,3.6617) (5.2217,3.5879) (5.2815,3.5131) (5.3414,3.4376) (5.4013,3.3612) (5.4612,3.2840) (5.5210,3.2059) (5.5809,3.1270) (5.6408,3.0472) (5.7006,2.9666) (5.7605,2.8850) (5.8204,2.8026) (5.8803,2.7193) (5.9401,2.6351) (6.0000,2.5500)};
+\draw[black!60] (0,1.80) node[left] {$75$} -- (0,0) node[left] {$30$} -- (6,0);
+\draw[gray,densely dashed] (4.8026,0) -- ++(0,1.8);
+\draw[thick,blue!55!black] plot coordinates {
+(0.0000,0.1639) (0.2401,0.1884) (0.4803,0.2132) (0.7204,0.2384) (0.9605,0.2640) (1.2006,0.2900) (1.4408,0.3164) (1.6809,0.3432) (1.9210,0.3704) (2.1612,0.3980) (2.4013,0.4260) (2.6414,0.4545) (2.8815,0.4834) (3.1217,0.5127) (3.3618,0.5424) (3.6019,0.5727) (3.8421,0.6033) (4.0822,0.6344) (4.3223,0.6660) (4.5624,0.6980) (4.8026,0.7306)};
+\draw[fill=white] (0.0000,0.1639) circle (1.7pt);\fill (4.8026,0.7306) circle (1.7pt);
+\draw[thick,red!55!black] plot coordinates {
+(4.8026,1.1909) (4.8624,1.2119) (4.9223,1.2331) (4.9822,1.2546) (5.0421,1.2764) (5.1019,1.2985) (5.1618,1.3208) (5.2217,1.3435) (5.2815,1.3665) (5.3414,1.3898) (5.4013,1.4134) (5.4612,1.4374) (5.5210,1.4617) (5.5809,1.4863) (5.6408,1.5112) (5.7006,1.5366) (5.7605,1.5622) (5.8204,1.5883) (5.8803,1.6147) (5.9401,1.6415) (6.0000,1.6687)};
+\draw[fill=white] (6.0000,1.6687) circle (1.7pt);\fill (4.8026,1.1909) circle (1.7pt);
+\node[below] at (0.0000,0) {$\alpha_1$};
+\node[below] at (4.8026,0) {$\beta_1$};
+\node[below] at (6.0000,0) {$\gamma_1$};
+\end{tikzpicture}
+\hspace{5mm}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize]
+\draw[black!60] (0,4.35) node[left] {$0.02$} -- (0,2.55) node[left] {$0$} -- (6,2.55);
+\draw[gray,densely dashed] (5.1731,2.55) -- ++(0,1.8);
+\draw[thick,blue!55!black] plot coordinates {
+(0.0000,2.5500) (0.2587,2.6194) (0.5173,2.6889) (0.7760,2.7587) (1.0346,2.8286) (1.2933,2.8987) (1.5519,2.9690) (1.8106,3.0395) (2.0692,3.1101) (2.3279,3.1810) (2.5866,3.2520) (2.8452,3.3232) (3.1039,3.3946) (3.3625,3.4662) (3.6212,3.5380) (3.8798,3.6099) (4.1385,3.6821) (4.3971,3.7544) (4.6558,3.8269) (4.9145,3.8996) (5.1731,3.9724)};
+\draw[thick,red!55!black] plot coordinates {
+(5.1731,3.9724) (5.2145,3.9025) (5.2558,3.8325) (5.2971,3.7623) (5.3385,3.6920) (5.3798,3.6216) (5.4212,3.5511) (5.4625,3.4804) (5.5039,3.4096) (5.5452,3.3387) (5.5866,3.2676) (5.6279,3.1965) (5.6692,3.1251) (5.7106,3.0537) (5.7519,2.9821) (5.7933,2.9104) (5.8346,2.8386) (5.8760,2.7667) (5.9173,2.6946) (5.9587,2.6223) (6.0000,2.5500)};
+\draw[black!60] (0,1.80) node[left] {$155$} -- (0,0) node[left] {$110$} -- (6,0);
+\draw[gray,densely dashed] (5.1731,0) -- ++(0,1.8);
+\draw[thick,blue!55!black] plot coordinates {
+(0.0000,0.2839) (0.2587,0.3030) (0.5173,0.3221) (0.7760,0.3412) (1.0346,0.3605) (1.2933,0.3798) (1.5519,0.3992) (1.8106,0.4186) (2.0692,0.4381) (2.3279,0.4577) (2.5866,0.4773) (2.8452,0.4970) (3.1039,0.5168) (3.3625,0.5367) (3.6212,0.5566) (3.8798,0.5766) (4.1385,0.5966) (4.3971,0.6168) (4.6558,0.6370) (4.9145,0.6572) (5.1731,0.6776)};
+\draw[fill=white] (0.0000,0.2839) circle (1.7pt);\fill (5.1731,0.6776) circle (1.7pt);
+\draw[thick,red!55!black] plot coordinates {
+(5.1731,1.3584) (5.2145,1.3697) (5.2558,1.3811) (5.2971,1.3925) (5.3385,1.4039) (5.3798,1.4154) (5.4212,1.4269) (5.4625,1.4384) (5.5039,1.4500) (5.5452,1.4617) (5.5866,1.4733) (5.6279,1.4850) (5.6692,1.4967) (5.7106,1.5085) (5.7519,1.5203) (5.7933,1.5322) (5.8346,1.5441) (5.8760,1.5560) (5.9173,1.5680) (5.9587,1.5800) (6.0000,1.5920)};
+\draw[fill=white] (6.0000,1.5920) circle (1.7pt);\fill (5.1731,1.3584) circle (1.7pt);
+\node[below] at (0.0000,0) {$\alpha_2$};
+\node[below] at (5.1731,0) {$\beta_2$};
+\node[below] at (6.0000,0) {$\gamma_2$};
+\end{tikzpicture}
+\caption{The two gaps, with $g$ on the horizontal axis. Above, the deficit
+$C-H$. Below, the possible values of $\omega_3$ along the boundary.
+At each dashed line both solid points occur. Open endpoints delimit
+the range of Theorem~\ref{rigidity}. The scales differ between panels.
+Curves are plotted from the formulas for illustration.}
+\end{figure}
+
+\section{The reduction to periods}
+
+We use \cite[Proposition 3.7 and Corollary 3.8]{RCR} in the
+conventions of that paper. For background on the correspondence
+and topology see also \cite{Roy,RoyTop}. A positive period is a segment of an
+ordered five-tuple of positive numbers, from a row to a dilate by
+a factor greater than one. The entries are continuous piecewise
+linear functions of their sum. One rank moves at speed one on each
+piece. At a switch to a higher rank the ranks in between, including
+the two endpoints, must coincide. These rules hold across the join
+under scaled repetition. Such repetition gives a proper system
+since the first entry tends to infinity. Conversely the self-similar
+systems in the density theorem can be cut at a positive row and its
+dilate. We allow ties and use the same sum as time throughout.
+
+Write the row as $(P,D\,;\,D_1,D_2,D_3)$, with bottom sum $M=P+D$
+and top sum $T=D_1+D_2+D_3$. The extrema $a,b$ of $T/M$ on
+positive periods have closure equal to the arithmetic spectrum.
+This uses the cut after two coordinates in \cite[(3.2)]{RCR}.
+In particular $a\ge3/2$. It suffices to prove $a\le H(g)$
+on periods and to attain $(H(g),gH(g))$ in the closure for every
+$g$. Indeed the upper bound then extends by continuity. For a finite
+pair passing the tests take $h=H^{-1}(a)\le b/a$.
+The point $(a,ah)$ implies $(a,b)$ by \cite[Theorem 2.9]{RCR}.
+The infinite pairs and the boundary $G$ through $\sqrt2$ are
+supplied by \cite[Proposition 2.6]{RCR}. The portion $g\ge2$ follows
+from \cite[Theorem 2.8 and Proposition 9.1]{RCR}. These results and
+the correspondence also transfer the answer to the number-field
+setting with the normalizations of \cite{RCR}.
+
+
+\section{A bound at a change of the smallest coordinate}
+
+Repeat a positive period in both directions. A start is a switch
+from bottom to top motion, so $D=D_1$. Call it selected if its
+top run reaches the second or third top rank, and full if it
+reaches the third. There are full starts in every period. A block
+runs from a selected start to the next selected start. Denote the
+two top triples by $(D,e,f)$ and $(D',Z,Y)$ in this paragraph.
+At the end of the first top run the triple is $(c,Z,Y)$, since
+only the first top rank can move subsequently in the block.
+Upward switches and the peak bound give
+\begin{equation}\label{block}
+       D'\ge c\ge e,\qquad c+Z+Y\le agM,\qquad
+       aM'\le agM+D'-c .
+\end{equation}
+Fullness gives $Z\ge f$ and otherwise $Y=f$.
+
+Call a selected start a release if $P$ increases during its block.
+In this case $P'\ge D$ by the switch rule, and
+\[
+ P'+c+(1-1/a)(D'-c)\le gM,\quad
+ D+e\le gM,\quad P/M\ge 1-g/2.
+\]
+Let $J$ be the last full start strictly before a release. Use
+subscript $0$ at $J$ and let $V_0$ be the top sum at the end of
+its run. Put
+\[
+ H_0=(T-V_0)/a,\qquad W_0=gM_0+H_0-M.
+\]
+Both are nonnegative. At the end of the full run the first two
+top entries sum to at least $T_0-D_0$. All top increases up to the
+release after this run occur in those first two entries. Therefore
+\[
+ (a-1)M_0+P_0+aH_0\le D+e\le gM.
+\]
+With $p_0=P_0/M_0$, $\eta=H_0/M_0$ and $w=W_0/M_0$ this gives
+\begin{equation}\label{budget}
+   \delta\ge p_0+(a-g)\eta+gw,\qquad M/M_0=g+\eta-w.
+\end{equation}
+
+Suppose $a>G$. Then $a>g$ and $0<p_0\le\delta<1/(1+g)$.
+Call the release a mark if $P=P_0$. At an unmarked release,
+a crossing after motion of the bottom rank gives $P\ge D_0$.
+Consequently
+\[
+  \frac PM\ge\frac{1-p_0}{g+\eta}
+      \ge\frac{1-\delta}g>\delta ,
+\]
+where $g(a-g)\ge1-\delta$ was used. The first release at or after
+$J$ has residual $P_0$, hence $P/M\le p_0\le\delta$ there.
+Applying the preceding argument to its own preceding full start
+shows that this release is a mark. In particular every unmarked
+release has a mark at or after its preceding full start and
+strictly before itself.
+
+At a mark, $p_0=(P/M)(g+\eta-w)$, so \eqref{budget} gives
+$\delta\ge gP/M\ge g(1-g/2)$. This proves $a\le C$ and also
+$a<A$. For $a\le G$ we already have $a<A$. This establishes
+\eqref{global} and supplies the marks for the sharper bounds.
+
+\section{Local data at a mark}
+
+In either gap suppose, seeking a contradiction, that the corresponding
+implication fails. By the scalar comparisons $a>s_j>G$ and $a\le C$.
+Normalize the mark to have $D=1$ and write
+\[
+  (z,1\,;\,1,e,f),\qquad X=1+z,\qquad
+            2/g\le X\le X_* .
+\]
+The lower bound uses the release inequality and the upper bound uses
+$P/M\le\delta/g$. Let $J$ have bottom sum $t$, and let $K$ be the
+sum of its last two entries. As $P_0=z$, the previous proof gives
+\[
+     (a-1)t+z\le K\le 1+e-aH_0,\qquad gt\ge X-H_0 .
+\]
+For $\theta=gX-1-e$ we obtain
+\begin{align}
+ 0\le\theta&\le 1-X/X_*,&
+ 0\le H_0&\le\frac{\delta X-gz}{ag-a+1},\label{theta}\\
+ \frac Kz&\ge\frac{g^2}{\delta},&
+ (a-g)X+\theta\le f&\le
+            \frac{ag(gX-z)}{a-1}-gX .\label{K}
+\end{align}
+Indeed substituting the upper bound on $H_0$ into
+$K\ge(a-1)(X-H_0)/g+z$ makes $K/z$ bounded below by
+an affine function of $X/z$ with positive slope
+$(a-1)(a-g)/(ag-a+1)$. Its minimum is at $X=X_*$.
+For the upper bound on $f$ use
+$f\le agt-(1+e-aH_0)$ and $t\le(1+e-aH_0-z)/(a-1)$,
+then $1+e-aH_0\le gX$.
+
+Write the selected successor $B$ as $(v,U\,;\,U,Z,Y)$ with
+$V=v+U$. By \eqref{block}, $v\ge1$, $U\ge e$ and
+\[
+  Z+Y\le agX-e,\qquad
+ 2\le V\le gX+\theta/(a-1)\le gX_* .
+\]
+The last comparison uses $g(a-1)X_*>1$.
+Both the mark and $B$ must be full. Otherwise, in the first case,
+$Y=f$ gives $2f\ge 2a-1$, contrary to the upper bound in
+\eqref{K}. Hence $Z\ge f$ and $Y\le a(g-1)X+1$.
+If $B$ were not full, its selected successor would have bottom
+entries at least $1,Z$ and largest top entry $Y$, giving
+$2Y\ge a+(a-1)(a-g)X$. The strict reverse inequality holds
+using the bound on $Y$. Both exclusions are among the comparisons
+in Section~\ref{computer}.
+
+Take the next mark. Write $q$ for its first entry in the current
+scale, $J'$ for its preceding full start and $K'$ for the sum of
+the last two entries of $J'$. Then $q\ge1$, $J'\ge B$ in time,
+and $K'\ge qg^2/\delta$ by \eqref{K}. The time inequality holds
+since the present mark changes $P$ during its block, excluding
+that mark itself as $J'$. In particular the next mark lies strictly
+after $B$, so $B$ cannot itself be a mark. In fact
+$J'\ne B$, since $g^2/\delta>agX-1\ge Z+Y$ in both gaps.
+Write $E$ for the selected successor of $B$. The first entry
+is $q$ from $E$ through the next mark. For any intervening release
+at or after $E$ and strictly before that mark would have a preceding
+full start at least $B$. It would either be a mark itself or require
+one at or after $B$ and before that release, both impossible.
+In particular
+\begin{equation}\label{q}
+            q\le gV-Z,\qquad Y\ge(a-1)V+1-Z.
+\end{equation}
+The first inequality uses \eqref{block} at $B$, including when
+$B$ is not a release.
+
+\section{Two restrictions on the length of a return}
+
+\subsection*{First gap}
+If $J'=E$, then
+\[
+  g^2/\delta\le K'\le agV-Z
+  \le ag\left(gX+\frac{1-X/X_*}{a-1}\right)-(a-g)X
+  \le (ag^2-a+g)X_*.
+\]
+The last expression is obtained at $X=X_*$ by the positive slope
+test. Clearing denominators gives $S_1\ge0$, a contradiction.
+
+Thus $J'$ is strictly after $E$. Since $B$ is full, the second
+top entry at $E$ is at least $Y$. The next selected start has
+bottom maximum at least $Y$, hence $D_{J'}\ge Y$.
+By \eqref{q} and $Z\ge(a-g)X$ we have
+\[
+ \frac{D_{J'}}q\ge 1+\frac{(a-g-1)V+1}{gV-(a-g)X}.
+\]
+Choose the present mark to \emph{minimize} $X$ modulo scaling.
+The next mark has normalized sum $X'\ge X$. The upper bound
+on $K'$ at that mark gives
+\[
+        \frac{D_{J'}}q\le\frac{gX'/(X'-1)-a}{a-1}
+             \le\frac{gX/(X-1)-a}{a-1}.
+\]
+The lower bound decreases in $V$, so replace $V$ there by
+$V_0^*=(agX-2)/(a-1)$, using $e\ge1$.
+The resulting upper bound minus lower bound decreases in $X$
+on $[2/g,X_*]$ by the derivative test in the certificate.
+At $X=2/g$ the difference is
+$gL_1/(2(g^2+g-a))$. Thus $L_1\ge0$, again a contradiction.
+
+\subsection*{Second gap}
+Now $g^2/\delta>agV$, excluding $J'=E$ as well.
+Write $E=(q,D\,;\,D,I,H')$ and $W=q+D$. From fullness of $B$
+and \eqref{block} we obtain
+\[
+ D\ge Z,\quad I\ge Y,\quad H'\le agV-Z-Y\le(ag-a+1)V-1,\quad
+ W\le\frac{agV-q-Z}{a-1}.
+\]
+Also $Y\ge(a-g-1)V+2$ by \eqref{q}. The start $E$ must be full,
+since otherwise $2H'\ge aq+(a-1)I$, excluded by these bounds.
+
+If $J'$ immediately follows $E$ among selected starts, then
+\[
+ g^2/\delta\le K'\le agW-I\le
+ \frac{ag(agV-1-Z)}{a-1}-(a-1)V-1+Z .
+\]
+The last expression increases in $V$ and decreases in $Z$.
+Use $V\le gX+\theta/(a-1)$ and $Z\ge(a-g)X+\theta$.
+The coefficient of $\theta$ is $u^2-u>0$ with $u=ag/(a-1)$.
+Substitute $\theta=1-X/X_*$. The slope in $X$ is positive by
+the certificate, so evaluation at $X_*$ gives $S_2\ge0$.
+
+Otherwise let $F$ be the selected successor of $E$. The selected
+successor of $F$ is no later than $J'$. Hence the bottom maximum
+of $F$ is at least $I$ and its second top entry lies between $H'$
+and $D_{J'}$. The largest entry of $J'$ is at most the second top
+entry of the next mark by fullness of $J'$. In the present scale
+that entry is at most $q(gX'-1)/(X'-1)\le qR$, since $X'\ge2/g$.
+Consequently
+\[
+  aq+(a-1)D_{J'}\le K'\le2qR,\quad D_{J'}\le qd,\qquad
+  aq+(a-1)I\le q(d+R),\quad I\le qi .
+\]
+The bound on $I$ uses the minimum ratio at $F$, whose first entry
+is $q$ and whose largest entry is at most $qR$.
+Thus $q(d+i)\ge I+H'\ge aq+(a-1)Z$. Finally
+\[
+   \frac Zq\ge\frac{Z}{gV-Z}\ge\frac{a-g}{g^2+g-a},
+\]
+using the same bounds involving $\theta$ and $g(a-1)\ge a-g$.
+This forces $L_2\ge0$, the last contradiction.
+
+\section{Constructing the periods}
+
+Here are conventions for reading all the arrays. Consecutive rows
+are starts, possibly with an intermediate stop as specified below.
+Append the initial row scaled by $L$ to close the array.
+For two successive top triples $(x,y,z)$ and $(x',y',z')$ we use
+\begin{equation}\label{interlace}
+              x'\ge y,\qquad y'\ge z,\qquad z'\ge z .
+\end{equation}
+Raise the first to $y$, the second to $z$, the third to $z'$,
+the second to $y'$ and the first to $x'$. Omit zero moves.
+This is legal even with ties. A stated single-rank transition
+instead changes just the first top entry. In the bottom pair
+raise only the maximum when the first entry stays fixed.
+Otherwise the new first entry $P'$ is at least the old maximum.
+Raise the maximum to $P'$, then the first to $P'$, then the
+maximum to $D'$. All these steps respect the order and the switch
+rule, including around the join. The ratio increases during top
+motion and decreases during bottom motion. A row of top sum $aM$
+therefore gives the desired minimum. Between two such rows one
+only needs $M'\le gM$ for the peak. The first step in each array
+attains the maximum $ag$.
+
+\subsection*{From $\sqrt2$ to the golden ratio}
+For $\sqrt2\le g\le(1+\sqrt5)/2$ use $a=C$ and set
+\[
+ x=1-2/g+2/g^2,\quad e=3g-4+2/g,\quad
+ f=2a-1-e,\quad L=g^3,\quad q=L/R .
+\]
+Use the rows
+\[
+ \begin{array}{cc|ccc}
+ 1/R&1&1&1&e\\
+ 1&1&1&e&f\\
+ q&xL&xL&L&L
+ \end{array}
+\]
+with all bottom sums increasing by a factor $g$. Here $q\ge1$
+by the upper endpoint and $q\le xL$ by $x\ge1/R$.
+We have $1\le e\le f$, $x\le1$ and
+\[
+ xL-e=(g-1)^2(g^2-2)/g,\qquad
+ L-f=(g-1)^2(g^2-g+2)/g .
+\]
+These verify the needed order and interlacing. The three top
+sums equal $aM$ by substitution.
+
+\subsection*{First gap and its neighbors}
+For $(1+\sqrt5)/2\le g\le1.78$ the short construction uses
+$a=\min(C,s_1)$. Put
+\[
+ z=X_*-1,\quad e=gX_*-1,\quad f=(a-g)X_*,
+ \quad L=1/z,\quad h=1/\delta-1,\quad Y=a(1+e)-e-f .
+\]
+Use
+\[
+ \begin{array}{cc|ccc}
+ z&1&1&e&f\\
+ 1&e&e&f&Y\\
+ 1&f&f&L&eL\\
+ 1&h&h&L&eL
+ \end{array}
+\]
+with a single-rank transition from row three to row four.
+Row three has ratio at least $a$ by comparison to row four, since
+$f\le h$ and $a>1$. The other rows have ratio $a$.
+The peak into row three requires $f+(1+e)L\le ag(1+e)$,
+equivalent to $S_1\ge0$. The next peak uses $1+h\le g(1+f)$.
+The last bottom ratio is $g$. Here $e\ge1$ follows from $a\le C$.
+The certificate verifies $f\ge e$, $f\le Y\le L$,
+$f\le h\le L$ and the remaining peak comparison.
+
+For $1.74\le g\le1.81$ the long construction uses $a=\min(C,l_1)$.
+Define
+\[
+ f=2a/g-2,\quad q=2g-f,\quad Y=2a-1-f,\quad L=qR,\quad
+ D=\frac{2L-aq}{a-1},\quad H'=2a(g-1)+1 .
+\]
+Use
+\[
+ \begin{array}{cc|ccc}
+ 1/R&1&1&1&f\\
+ 1&1&1&f&Y\\
+ q&f&f&Y&H'\\
+ q&D&D&L&L
+ \end{array}
+\]
+with top sums $aM$. The first two bottom ratios equal $g$,
+the third uses $q+D\le 2g^2$, and the last uses $a\le C$.
+The inequality $D\ge Y$ is $L_1\ge0$. The remaining comparisons
+are $1\le q\le f\le Y\le H'\le L$ and $D\le L$.
+In the overlap choose the construction giving the larger $a$.
+
+\subsection*{Second gap and its neighbors}
+For $1.81\le g\le1.874$ take $a=C$ before $1.849$ and
+$a=\min(C,s_2)$ thereafter. Use $X_*,V_*,Z_*,Y_*,M_*$
+from Section~1, dropping the stars on $Z,Y,M$ in the array.
+Put $z=X_*-1$, $e=V_*-1$, $L=1/z$, $h=1/\delta-1$ and
+$H'=aM_*-M_*+1-Y_*$.
+Use
+\[
+ \begin{array}{cc|ccc}
+ z&1&1&e&Z\\
+ 1&e&e&Z&Y\\
+ 1&Z&Z&Y&H'\\
+ 1&M-1&M-1&Y&H'\\
+ 1&Y&Y&L&eL\\
+ 1&h&h&L&eL
+ \end{array}
+\]
+with single-rank transitions from row three to four and from
+five to six. The exceptional rows three and five have ratio
+at least $a$ by comparison with their successors, while the
+remaining rows have ratio $a$. The peak into row three is exact
+by the choice of $M_*$. The peak into row five is bounded since
+$Y_*+g^2/\delta\le agM_*$ is $S_2\ge0$. The further checks are
+\[
+  1\le e\le Z\le M_*-1\le Y\le H'\le L,\qquad
+  Y\le h\le L,\qquad M_*\le g(1+Z),\quad 1+h\le g(1+Y).
+\]
+
+For $1.873\le g\le1.88$ take $a=\min(C,l_2)$ through $1.878$
+and $C$ thereafter. Reset the variables by
+\[
+ Z=2a/g-2,\quad Y=2a-1-Z,\quad q=2g-Z,\quad D=qd,\quad L=qR,
+\]
+\[
+ I=aq+(a-1)Z-D,\qquad F=aq+(a-1)I-D .
+\]
+Use
+\[
+ \begin{array}{cc|ccc}
+ 1/R&1&1&1&Z\\
+ 1&1&1&Z&Y\\
+ q&Z&Z&I&D\\
+ q&I&I&D&F\\
+ q&D&D&L&L
+ \end{array}
+\]
+with all top sums $aM$. Here $F\le L$ is equivalent to $I\le qi$,
+which is $L_2\ge0$ since $Z/q=(a-g)/(g^2+g-a)$.
+The last bottom ratio uses $a\le C$ as before. The remaining
+checks are $1\le q\le Z\le Y\le I\le D\le F$,
+$q+I\le2g^2$ and $q+D\le g(q+I)$. Again choose the larger
+value of $a$ on the overlap.
+
+\section{Continuation up to two}
+
+\subsection*{Finite cover}
+For $1.88\le g\le1.992$ take $a=C$. On each of the four intervals
+in the following table interpolate the displayed vectors linearly
+in $g$ between the endpoints. The interpolated vector equals
+\[
+           10^7\big(p,(2-g)v,(2-g)D_2,\ldots,(2-g)D_{N-2}\big).
+\]
+Its length is $N-1$. At a shared endpoint either construction works.
+\begin{center}\small
+\begin{tabular}{rl}
+\toprule
+$1000g$ & Vector at the endpoint\\
+\midrule
+1880 & 10375665, 9792574, 3266855, 6953850\\
+1934 & 10004234, 5956486, 1892541, 4276815\\
+\midrule
+1934 & 10014693, 9694516, 1891703, 3622292, 6735739\\
+1969 & 10030725, 5314342, 909631, 2074329, 4385471\\
+\midrule
+1969 & 10009206, 6839207, 910436, 2004179, 3001824, 6211199\\
+1985 & 10018871, 4935291, 445159, 1010386, 2153587, 4422841\\
+\midrule
+1985 & 10007534, 6370961, 445364, 882350, 1605324, 2597668, 4565234\\
+1992 & 10014077, 4967280, 238585, 494348, 1064191, 2199318, 4460490\\
+\bottomrule
+\end{tabular}
+\end{center}
+Set $L=pR$, $h=p(2/(g(2-g))-1)$ and
+\[
+      D_0=D_1=1,\quad D_{N-1}=h,\quad D_N=L .
+\]
+Start at $(1/R,1\,;\,1,1,2a/g-2)$. At rows $1\le j<N$ the
+bottom pair is $(P_j,D_j)$ with $P_1=1$ and $P_j=p$ for $j\ge2$.
+Put $M_j=P_j+D_j$. The top triple is
+\[
+ (D_j,E_j,Z_j),\qquad E_j=D_{j+1}\quad(j\ne N-2),\qquad
+ E_{N-2}=v,\qquad Z_j=aM_j-D_j-E_j .
+\]
+Thus $E_{N-1}=Z_{N-1}=L$ by the formula for $C$.
+Insert $(p,v\,;\,v,L,L)$ just before row $N-1$, followed by
+a single-rank transition. This extra row has ratio at least $a$
+since $v\le h$. The last step into the dilated initial row
+has bottom ratio $g$.
+
+For transparency the inequalities checked on each interval are
+\[
+  1\le p\le D_2,\qquad 2a/g-2\le D_2,\qquad v\le h\le L,
+  \qquad p+h\le g(p+v),
+\]
+and, for $1\le j\le N-2$,
+\[
+ D_j\le E_j\le Z_j\le E_{j+1},\qquad
+ E_j+aM_{j+1}-D_{j+1}\le agM_j.
+\]
+At $j=N-2$ the last inequality is the peak test $v+2L\le agM_j$
+at the inserted row. These tests give exactly the order,
+interlacing and peak bounds required by the construction.
+
+\subsection*{An unbounded number of steps}
+For $1.992\le g<2$ let $N=\lceil\log_g R\rceil\ge9$ and
+$s=(R/g^3)^{1/(N-3)}$. Then $1.77<g^{5/6}\le s\le g$.
+Indeed $g^7(2-g)$ decreases from a value below one, giving $N\ge9$.
+Also $R>g^{N-1}$, so $s>g^{(N-4)/(N-3)}$.
+Starting with $M_0=2/g$, take $N$ successive bottom ratios
+\[
+                 g,\ g,\ \underbrace{s,\ldots,s}_{N-3},\ g .
+\]
+The product is $R$. Take $(P_0,D_0)=(1/R,1)$, $P_j=1$ and
+$D_j=M_j-1$ for $1\le j\le N$, and extend by scaling.
+At each row use the triple
+$(D_j,D_{j+1},aM_j-D_j-D_{j+1})$, $a=C$.
+For order and interlacing it suffices to check
+\begin{equation}\label{windows}
+         D_j+2D_{j+1}\le aM_j\le D_j+D_{j+1}+D_{j+2}.
+\end{equation}
+At $j=0$ this is $1\le2a/g-2\le2g-1$. For $1\le j\le N-1$
+the lower bound follows from
+$(1+2g-a)M_j\le3$, as $M_j\le2/(g(2-g))$.
+For the upper bound at $j=1$ use $1+g+gs-a\ge3/2$.
+For $2\le j\le N-2$ use $(1+s+s^2-a)2g\ge3$.
+Both numerical comparisons follow from $g\ge1.992$, $s>1.77$
+and $a\le5$. At $j=N-1$ the last two top entries equal $R$,
+giving equality on the right. All bottom ratios are at most $g$,
+so this completes the construction.
+
+\section{Rational certificates and scope}\label{computer}
+
+The proof uses finite interval computations. The complete verification
+files for the boundary are supplied with the manuscript. They require Python with
+assertions enabled and use only its standard library. The period
+table is a certificate of existence. The optimization that suggested
+its entries is not used in verification.
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+File & Range of $g$ & Purpose\\
+\midrule
+\texttt{check\_first.py} & $[1.618,1.81]$ & First gap and adjoining periods\\
+\texttt{check\_second.py} & $[1.81,1.88]$ & Second gap and adjoining periods\\
+\texttt{cover.py} & $[1.88,1.992]$ & Four polynomial families\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+We detail the logic of the certificates to specify what is checked
+by computation. All interval endpoints are rational. Addition,
+negation and multiplication enclose the possible values by endpoint
+arithmetic. Reciprocation requires two endpoints of the same strict
+sign. An inequality is accepted only when the interval for its
+difference has positive lower endpoint. Portions of the proof with
+equality, such as the final peak at $a=C$, were handled algebraically.
+
+Start with cells of width $1/1000$ in the first two ranges. Bisect
+a cell if a comparison is inconclusive, retaining both halves.
+The derivative signs for the residuals are checked on their entire
+rectangles, by explicit differentiation for the first gap and
+interval evaluation of the chain rule for the second. Opposite signs
+at the ends of the $a$ intervals give unique roots. Since the roots
+increase with $g$, bisection for 24 steps at both endpoints of a
+cell encloses their ranges. Comparisons of the ratios of partial
+derivatives give the ordering of slopes used in Section~1.
+Signs at the six pairs of rational endpoints in the table then
+prove the asserted crossing brackets.
+
+For the exclusion proofs use all $a$ from the lower enclosure
+of $s_j$ to the upper enclosure of $C$, skipping empty intervals.
+The functions named \texttt{upper} test the exclusions of non-full
+starts, the bounds on $K'$ that rule out early returns, and the
+positive slopes used for the short returns. In the first gap they
+also test the negative derivative of the long comparison. More
+explicitly, with $V_0^*$ as in Section~5 this is the assertion
+\[
+ \frac{d}{dX}\left[
+ \frac{gX/(X-1)-a}{a-1}
+ -1-\frac{(a-g-1)V_0^*+1}{gV_0^*-(a-g)X}\right]<0 .
+\]
+For the constructions, the functions \texttt{short} and \texttt{long}
+test the remaining order and peak comparisons in Section~6.
+
+For the four intervals in Section~7 multiply the slack of each
+displayed inequality by $g(2-g)>0$. The result is a polynomial
+of degree at most six. Indeed the only denominators in the rows
+are factors of $g(2-g)$ and the highest-degree product before
+clearing is $agp$, with $p$ affine in $g$. Rescale the interval
+affinely to $0\le t\le1$. The third script reconstructs each polynomial
+from the seven values at $t=k/6$ by rational interpolation.
+For a power expansion $\sum_{k=0}^6 c_kt^k$, the coefficient
+of $\binom6j t^j(1-t)^{6-j}$ in the Bernstein basis is
+\[
+              \sum_{k=0}^j c_k\binom jk/\binom6k .
+\]
+All 672 coefficients are strictly positive. Since the basis is
+nonnegative and sums to one this proves every inequality on the
+entire interval.
+
+This proves the finite comparisons invoked above and completes
+Theorem~\ref{membership} and Corollary~\ref{arcs}. The periods,
+return argument and use of the arithmetic correspondence are
+mathematical proofs outside the scope of the calculation. The
+auxiliary program \texttt{membership.py} implements the finite
+rational membership test. None of these programs constitutes a
+Lean formalization of this theorem.
+
+\section{Rigidity on the four intervening arcs}
+
+The two alternatives in the upper bound also constrain all periods
+on the boundary. In this section take $\alpha_j<g<\gamma_j$,
+$a=H(g)$ and $b=ag$. Keep the notation of Sections~4--5 and put
+\[
+  L_s=\frac{g-\delta}{\delta},\qquad
+  L_l=(2g+2-2a/g)R,\qquad
+  w_s=(1+b)\frac{g}{\delta}-1,\qquad
+  w_l=(1+b)\frac{2}{2-g}-1 .
+\]
+Here $w_s<w_l$ because $a<C$. In a period count all starts, including
+those that move only the first top rank during the ensuing top run.
+
+\begin{theorem}\label{rigidity}
+For $g<\beta_j$ the possible dilations of positive periods giving
+$(a,b)$ are exactly $L_s^k$, $k\ge1$ integral. For $g>\beta_j$ they
+are exactly $L_l^k$. At $g=\beta_j$ both lists occur and there are
+no further dilations. The minimum starts for one return in the
+respective families are
+\[
+\begin{array}{c|cc}
+     & \text{short}&\text{long}\\\hline
+ j=1&4&4\\
+ j=2&6&5
+\end{array}
+\]
+and the minima for $k$ returns are multiplied by $k$.
+
+For the ordinary exponent $\omega_3$ of approximation by four-planes,
+the complete arithmetic fiber at $(a,b)$ is
+\[
+ \{\omega_3(u):(\wh_2(u),\omega_2(u))=(a,b)\}=
+ \begin{cases}
+     \{w_s\}&g<\beta_j,\\
+     \{w_s,w_l\}&g=\beta_j,\\
+     \{w_l\}&g>\beta_j.
+ \end{cases}
+\]
+\end{theorem}
+
+\begin{proof}
+We first record precisely how to use the inequalities at equality
+and under passage to a limit. Take periods with pairs tending to
+$(a,b)$, including the possibility of a constant sequence. The
+condition $a>G$ persists, so marks exist. At any chosen return
+normalize as in Section~4. The estimates through \eqref{K} hold
+before taking limits. The strict exclusions of non-full starts,
+and of the early possibilities for $J'$, persist by continuity
+and compactness of the normalized ranges. In particular $E$ has
+first entry $q$ and its bottom sum $W$ satisfies
+\[
+           W\le(agV-q-Z)/(a-1)
+\]
+in the limit, by \eqref{block}. This bound applies also in the first
+gap. The variables of the mark, $B$ and $E$ are bounded, as are $q$
+and the row at $J'$ by \eqref{K} at the next mark and $X'\ge2/g$.
+All intervening entries are bounded by monotonicity. Thus for any
+sequence of chosen returns one can take limits of the finitely many
+rows used in the comparisons, with a fixed return type, even if the
+number of intermediate rows is unbounded. In the rest of the proof
+the row equalities refer to this limiting data.
+
+Call a return short if $J'=E$ in the first gap or $J'$ immediately
+follows $E$ in the second. Call the other returns long. On the
+boundary both residuals are nonpositive and at least one vanishes.
+The short comparisons therefore force $S_j=0$. Equality in the
+strict slope comparisons, including $K'\ge qg^2/\delta\ge g^2/\delta$,
+yields
+\[
+        X=X_*,\quad q=1,\quad \theta=0,\quad V=gX,\quad
+          Z=(a-g)X,\quad K'=g^2/\delta .
+\]
+For the second gap it also forces $I=Y=Y_*$ and $W=M_*$.
+Equality in the lower bound on $K'$ at the next mark forces
+$X'=X_*$, since the slope in $X'/z'$ is strictly positive.
+It gives $D_{J'}=(g^2/\delta-a)/(a-1)=1/\delta-1$.
+
+For a long return in the first gap retain $X'$ in the upper
+comparison instead of minimizing $X$. Set
+\[
+  U(x)=\frac{gx/(x-1)-a}{a-1},\qquad
+  B(x)=1+\frac{(a-g-1)V_0^*(x)+1}{gV_0^*(x)-(a-g)x}.
+\]
+Section~5 proves $U(X')\ge B(X)\ge U(X)$ since $L_1\le0$.
+The latter inequality is strict unless $X=2/g$ and $L_1=0$.
+In particular $X'\le X$. In the second gap the long comparison
+forces $L_2=0$, $I=qi$ and $H'=D_{J'}=qd$ by equality in the
+bounds on $I+H'$. Hence $K'=2qR$, forcing $X'=2/g$ by strict
+decrease of $(gX'-1)/(X'-1)$.
+
+There cannot be periods of mixed types arbitrarily far along the
+sequence. Otherwise choose a long return immediately followed by
+a short one in cyclic order. In the limit its target $X'$ is
+$X_*>2/g$, contradicting the second-gap conclusion or, in the
+first gap, forcing $X=X'=X_*$ contrary to strictness.
+Pass to a subsequence of a single type. For pure long returns
+in the first gap choose the return whose target maximizes the
+normalized sum. Then $X'\ge X$ forces $X'=X=2/g$ and $L_1=0$.
+Thus every mark in either long family has $X=2/g$ in the limit.
+Returning to the equality conditions in Section~5 gives
+\[
+      \theta=0,\quad V=2,\quad Z=2a/g-2,\qquad q=2g-Z .
+\]
+Indeed in the first gap equality is needed in the bounds on $V$
+and $Z$ and in $q\le gV-Z$. In the second it is needed in the
+lower bound on $Z/q$. All the asserted convergences are uniform
+over the returns of periods of the given type, since a sequence
+violating uniformity could itself have been selected above.
+
+For an exact period, the ratio of the first entries of consecutive
+marks is $q/(X-1)$, giving precisely $L_s$ or $L_l$. A period may
+be counted from a mark up to but excluding its dilate. The long cases have at least
+four and five starts per return, respectively, just by counting
+the selected starts up to and including $J'$. In the first short
+case the end of the run at $B$ has first top entry $Z=f$ by
+equality in $K'\le agV-Z$. Since $D_{J'}=h>f$, at least one
+further start is necessary between $B$ and $J'$. In the second
+short case equality in the bound on $W$ forces the corresponding
+entry at the end of the run at $B$ to be $Z$, strictly below
+$M_*-1$. At the end of the run at $E$ it is $I=Y_*$, strictly
+below $h$. Both intervening blocks need an extra start. The
+strict comparisons are certified in the short constructions.
+Section~6 attains all four counts, and repetition gives the powers.
+
+Finally write $\sigma$ for time, the sum of all five entries.
+The minimum of $P/\sigma$ occurs at the onset of a motion of $P$,
+since the quotient increases while $P$ grows and decreases otherwise.
+In both families $e=gX-1$, $V=gX$, $v=1$, $U=e$ in the limit.
+At the first such onset in the marked block, the top sum tends to
+$bX$. Indeed $T_B\ge aV$, while the first peak is at most $bX$
+and differs from $T_B$ by at most $U-e$ by \eqref{block}.
+The second bottom entry at onset is between $1$ and $v$, since
+the first must catch it to return to the top. Hence the quotient
+there tends to
+\[
+                     \frac{X-1}{(1+b)X}.
+\]
+At any later onset before $E$ the first entry is at least one
+and time is at most $(1+b)W$ in the limit. This gives a strictly
+larger lower bound, since $W\le ag^2X/(a-1)$ and
+$ag^2(X_*-1)<a-1$ by the interval test named \texttt{trough}.
+From $E$ to the next mark the first entry stays fixed.
+Thus the minima converge to the displayed value.
+By joint density and realization in \cite[Proposition 3.7]{RCR},
+$\omega_3$ is the reciprocal of this minimum minus one in the
+limit. Both values are attained by the exact periods whenever
+the corresponding branch is active.
+\end{proof}
+
+\subsection*{Two independent scales at one point}
+At either $\beta_j$ the two dilation factors are multiplicatively
+independent. The following table gives the degree of $g$,
+a prime certifying irreducibility by reduction, and the two
+norms from $\Q(g)$ to $\Q$.
+\[
+\begin{array}{c|rr|rr}
+ j&[\Q(g):\Q]&\text{prime}&N(L_s)&N(L_l)\\\hline
+ 1&11&11&-725/32&184/9\\
+ 2&24&73&969/2&-65536/1127
+\end{array}
+\]
+Here are reproducible details for this supplementary calculation.
+Take the reduced numerators of $S_j,L_j$ and eliminate $a$ by
+the resultant. Removing factors $g(g-1)$ in the first case and
+$(g-1)^3$ in the second gives, up to a constant, an irreducible
+polynomial $p$ of the indicated degree, by the modular tests.
+The degree-one subresultant in $a$ has leading coefficient coprime
+to $p$. It gives $a$ as a rational function of $g$. Substituting
+this in either dilation and writing the result $u(g)/v(g)$ gives
+the norm by
+\[
+  \operatorname{lc}(p)^{\deg v-\deg u}
+     \operatorname{Res}(p,u)/\operatorname{Res}(p,v).
+\]
+For each row, $g$ is strictly between one and two, so none of the removed factors vanishes. The script \texttt{norms.py} verifies these identities using SymPy.
+The valuations at $5$ in the first row and $3$ in the second exclude
+any nontrivial multiplicative relation.
+
+Consequently, although the exponent pair spectrum is semialgebraic,
+the real field with a predicate just for the dilation set at either
+crossing defines the integers. Indeed if this set is $D$, the
+elements $x\in D$ with $L_s x\in D$ are exactly the positive
+powers of $L_s$, and likewise for $L_l$. The constants are real
+algebraic. Adding inverses and one gives two cyclic multiplicative
+groups. The claim follows from Hieronymi's theorem \cite{Hier}.
+\subsection*{A failure of closure under minimum}
+
+There is a further distinction between the two types at $\beta_1$.
+For a row with entries $P_1,\ldots,P_5$ use the four forms
+\[
+           M,\quad -M,\quad P_1,\quad -P_4,\qquad M=P_1+P_2 .
+\]
+As in \cite{Counter}, the spectrum here consists of the coordinatewise
+lower limits after division by time on proper systems. By
+\cite[Sections 7--8]{RoyTop} it is compact with a dense subset coming
+from positive periods, and agrees with the corresponding spectrum
+of normalized logarithms of successive minima.
+
+\begin{corollary}
+This four-form spectrum is not closed under coordinatewise minimum.
+\end{corollary}
+\begin{proof}
+Use the two explicit periods at $g=\beta_1$. The first two values
+are $1/(1+b)$ and $-1/(1+a)$ for both. The smaller third value
+comes from the long period by Theorem~\ref{rigidity}. We show that
+the fourth value of the short period is strictly below any limit
+from the long family.
+
+Use the notation of the first long construction, with $Z=2a/g-2$,
+$Y=2a-1-Z$, $q=2g-Z$ and $L=qR$. In every limiting long return,
+the bottom sums and fourth entries at the mark, $B$, $E$, $J'$
+and the next mark, in order, are
+\[
+       (2/g,1),\quad (2,Z),\quad (2g,Y),\quad(q+Y,L),\quad(2L/g,L).
+\]
+Indeed $q=gV-Z$ forces $D_E=Z$ by \eqref{block}. Equality in the
+long comparison forces $D_{J'}=Y$ and the fourth entry of $E$
+lies between $Y$ and $D_{J'}$. Moreover
+$K'\ge aq+(a-1)Y=2qR$ by the equality defining $L_1$, and the
+largest entry of $J'$ is at most $qR$.
+
+Between two consecutive indicated rows with data $(m,x)$ and
+$(m',x')$, at the end of any motion of the fourth rank its
+normalized value is at most
+\[
+                        \frac{x'}{m+x+2x'} .
+\]
+Indeed the third entry must have reached at least $x$ by the
+upward switch and the fifth is at least the fourth. This bound
+applies before taking limits, using the corresponding actual rows.
+A maximum over a period occurs at such an end. The four bounds
+are all below $0.343$. In the short construction the row
+$(1,e\,;\,f,L_s,eL_s)$ during the second top run gives
+\[
+                    L_s/(1+e+f+L_s+eL_s)>0.345 .
+\]
+For these strict comparisons one may substitute the rational
+intervals $1.74903\le g\le1.74904$, $3.7883\le a\le3.7885$,
+the latter following from the two endpoint signs of $S_1$.
+
+If the coordinatewise minimum belonged to the spectrum, joint
+density would approximate it by periods. Their first two values
+force convergence to the stated crossing, and the third forces
+a long subsequence by the proof of Theorem~\ref{rigidity}.
+The bound on the fourth coordinate contradicts convergence.
+\end{proof}
+
+\paragraph{AI acknowledgement.}
+OpenAI models assisted with the mathematical arguments, the search
+for periods, exact computations and preparation of the manuscript.
+
+\newpage
+\paragraph{Reproducibility.}
+The scripts \texttt{check\_first.py}, \texttt{check\_second.py}
+and \texttt{cover.py} verify the inequalities needed in the boundary
+proof. The script \texttt{rank\_four.py} checks the two bounds in
+the last corollary. The additional norm calculation uses SymPy 1.14.
+For a separate check, \texttt{replay.py} compares the eight printed
+vectors with the input data, reconstructs the motion in 164 rational
+periods and checks the order, switch rule, dilation join and both
+extrema. These sample checks do not replace the interval or polynomial
+certificates. Run \texttt{python verify.py} in the accompanying
+directory to reproduce all calculations.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{RCR} M. Rivard-Cooke and D. Roy.
+\emph{Best versus uniform Diophantine approximation}.
+\href{https://doi.org/10.4064/aa250407-3-2}{Acta Arithmetica}, online
+2 December 2026. Numbering follows
+\href{https://arxiv.org/abs/2504.03106}{arXiv:2504.03106}.
+\bibitem{Counter} M. Rivard-Cooke and D. Roy.
+\emph{Counter-examples in parametric geometry of numbers}.
+\href{https://doi.org/10.4064/aa191217-9-4}{Acta Arithmetica 196}
+(2020), 303--323.
+\bibitem{Two} R. Gounder and S. Schmidt.
+\emph{The spectrum of approximation by two-planes in dimension five}.
+\href{https://github.com/Kohze/two-planes-dimension-five/releases/tag/v1.0.0}{Preprint and supplement, v1.0.0} (2026).
+\bibitem{Hier} P. Hieronymi. \emph{Defining the set of integers in expansions of the real field by a closed discrete set}. \href{https://arxiv.org/abs/0906.4972}{arXiv:0906.4972} (2009).
+\bibitem{Roy} D. Roy. \emph{On Schmidt and Summerer parametric geometry of numbers}.
+\href{https://annals.math.princeton.edu/2015/182-2/p09}{Ann. of Math. 182} (2015), 739--786.
+\bibitem{RoyTop} D. Roy. \emph{On the topology of Diophantine approximation spectra}.
+\href{https://doi.org/10.1112/S0010437X17007126}{Compos. Math. 153} (2017), 1512--1546.
+\end{thebibliography}
+\end{document}
